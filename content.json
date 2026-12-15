@@ -1,0 +1,542 @@
+{
+  "updatedAt": "2026-12-15T20:15:00Z",
+  "driveRoot": "https://drive.google.com/drive/folders/14Yc4i0dOMI7KbsYq1jagGQjEdQKpudBW",
+  "youtubePlaylist": "https://www.youtube.com/playlist?list=PLTvAtncSXp_mQCYhNFojvkdNmXgHlq9PJ",
+  "resources": [
+    {
+      "id": "drv-1ac-p1",
+      "level": "1AC",
+      "period": "P1",
+      "lessonId": "1ac-l1",
+      "type": "drive",
+      "title": "Dossier Drive 1AC · Période 1 (PPT & Vidéos de modelage)",
+      "meta": "Ressources numériques officielles · Semaines 1 à 5",
+      "url": "https://drive.google.com/drive/folders/1bhs6G7JTPhBHzgjmoCl_06hp-yrIi7AV"
+    },
+    {
+      "id": "drv-1ac-p2",
+      "level": "1AC",
+      "period": "P2",
+      "lessonId": "1ac-l4",
+      "type": "drive",
+      "title": "Dossier Drive 1AC · Période 2 (PPT & Vidéos de modelage)",
+      "meta": "Ressources numériques officielles · Expressions littérales & Équations",
+      "url": "https://drive.google.com/drive/folders/137id8A7DLuzjala7mNkjT4tQAO-pDeuT"
+    },
+    {
+      "id": "drv-1ac-p3",
+      "level": "1AC",
+      "period": "P3",
+      "lessonId": "1ac-l7",
+      "type": "drive",
+      "title": "Dossier Drive 1AC · Période 3 (PPT & Vidéos de modelage)",
+      "meta": "Ressources numériques officielles · Semaines 1 à 5",
+      "url": "https://drive.google.com/drive/folders/1qpJ-R1Sz7jXSc1FU9kvyOrcE01uRUXhw"
+    },
+    {
+      "id": "drv-1ac-p4",
+      "level": "1AC",
+      "period": "P4",
+      "lessonId": "1ac-l9",
+      "type": "drive",
+      "title": "Dossier Drive 1AC · Période 4 (PPT & Vidéos de modelage)",
+      "meta": "Ressources numériques officielles · Semaines 1 à 5",
+      "url": "https://drive.google.com/drive/folders/1y7vdtgXluGISpuCNSwxeZ9BprrHkNExw"
+    },
+    {
+      "id": "drv-1ac-p5",
+      "level": "1AC",
+      "period": "P5",
+      "lessonId": "1ac-l12",
+      "type": "drive",
+      "title": "Dossier Drive 1AC · Période 5 (PPT & Vidéos de modelage)",
+      "meta": "Ressources numériques officielles · Semaines 1 à 4",
+      "url": "https://drive.google.com/drive/folders/1yooVzMkfD6k0RFY1h3xa1P5b5eGcrulY"
+    },
+    {
+      "id": "pdf-1ac-cs1",
+      "level": "1AC",
+      "period": "P1",
+      "lessonId": "1ac-l3",
+      "type": "pdf",
+      "title": "Contrôle N° 1 Corrigé (PDF · 18 pages) — ASRIH MATHS",
+      "meta": "Correction complète détaillée · Période 1 · 1APIC",
+      "url": "https://drive.google.com/file/d/1TQ4rva5K5UY_flAmITH5wsOi_yn9VBJU/view?usp=drivesdk"
+    },
+    {
+      "id": "yt-1ac-l1-s1",
+      "level": "1AC",
+      "period": "P1",
+      "lessonId": "1ac-l1",
+      "type": "video",
+      "ytId": "cw9Mpr1m60c",
+      "title": "L1 · Séance 1 — Identifier les nombres inférieurs à 0",
+      "meta": "ASRIH MATHS · 10 min",
+      "url": "https://www.youtube.com/watch?v=cw9Mpr1m60c"
+    },
+    {
+      "id": "yt-1ac-l1-s2",
+      "level": "1AC",
+      "period": "P1",
+      "lessonId": "1ac-l1",
+      "type": "video",
+      "ytId": "Pw6EAhvT5C4",
+      "title": "L1 · Séance 2 — Nombres positifs et négatifs sur une droite numérique",
+      "meta": "ASRIH MATHS · 9 min",
+      "url": "https://www.youtube.com/watch?v=Pw6EAhvT5C4"
+    },
+    {
+      "id": "yt-1ac-l1-s3",
+      "level": "1AC",
+      "period": "P1",
+      "lessonId": "1ac-l1",
+      "type": "video",
+      "ytId": "ZlKfrAf5kS8",
+      "title": "L1 · Séance 3 — Reconnaître la valeur absolue d’un nombre",
+      "meta": "ASRIH MATHS · 12 min",
+      "url": "https://www.youtube.com/watch?v=ZlKfrAf5kS8"
+    },
+    {
+      "id": "yt-1ac-l1-s4",
+      "level": "1AC",
+      "period": "P1",
+      "lessonId": "1ac-l1",
+      "type": "video",
+      "ytId": "ZXQl-f3_wvQ",
+      "title": "L1 · Séance 4 — Comparer des nombres",
+      "meta": "ASRIH MATHS · 11 min",
+      "url": "https://www.youtube.com/watch?v=ZXQl-f3_wvQ"
+    },
+    {
+      "id": "yt-1ac-l1-c1",
+      "level": "1AC",
+      "period": "P1",
+      "lessonId": "1ac-l1",
+      "type": "video",
+      "ytId": "tJ-ZMJad-Fo",
+      "title": "L1 · Consolidation 1 — 8 exercices corrigés (Nombres négatifs)",
+      "meta": "ASRIH MATHS · 8 min",
+      "url": "https://www.youtube.com/watch?v=tJ-ZMJad-Fo"
+    },
+    {
+      "id": "yt-1ac-l2-s1",
+      "level": "1AC",
+      "period": "P1",
+      "lessonId": "1ac-l2",
+      "type": "video",
+      "ytId": "2SfT635NLUw",
+      "title": "L2 · Séance 1 — Additionner deux entiers sur une droite numérique",
+      "meta": "ASRIH MATHS · 8 min",
+      "url": "https://www.youtube.com/watch?v=2SfT635NLUw"
+    },
+    {
+      "id": "yt-1ac-l2-s2",
+      "level": "1AC",
+      "period": "P1",
+      "lessonId": "1ac-l2",
+      "type": "video",
+      "ytId": "hslW2FEZuZc",
+      "title": "L2 · Séance 2 — Additionner avec la valeur absolue",
+      "meta": "ASRIH MATHS · 9 min",
+      "url": "https://www.youtube.com/watch?v=hslW2FEZuZc"
+    },
+    {
+      "id": "yt-1ac-l2-s3",
+      "level": "1AC",
+      "period": "P1",
+      "lessonId": "1ac-l2",
+      "type": "video",
+      "ytId": "KoQAzjUqoDM",
+      "title": "L2 · Séance 3 — Commutativité et associativité de l’addition",
+      "meta": "ASRIH MATHS · 10 min",
+      "url": "https://www.youtube.com/watch?v=KoQAzjUqoDM"
+    },
+    {
+      "id": "yt-1ac-l2-s4",
+      "level": "1AC",
+      "period": "P1",
+      "lessonId": "1ac-l2",
+      "type": "video",
+      "ytId": "7_bmypZAjkY",
+      "title": "L2 · Séance 4 — Soustraire deux nombres entiers",
+      "meta": "ASRIH MATHS · 11 min",
+      "url": "https://www.youtube.com/watch?v=7_bmypZAjkY"
+    },
+    {
+      "id": "yt-1ac-l2-c2",
+      "level": "1AC",
+      "period": "P1",
+      "lessonId": "1ac-l2",
+      "type": "video",
+      "ytId": "GJ4T614iQ8o",
+      "title": "L2 · Consolidation 2 — 7 exercices corrigés (Addition & Soustraction)",
+      "meta": "ASRIH MATHS · 11 min",
+      "url": "https://www.youtube.com/watch?v=GJ4T614iQ8o"
+    },
+    {
+      "id": "yt-1ac-l2-s5",
+      "level": "1AC",
+      "period": "P1",
+      "lessonId": "1ac-l2",
+      "type": "video",
+      "ytId": "VOgaLwOuoQg",
+      "title": "L2 · Séance 5 — Additionner et soustraire dans des expressions numériques",
+      "meta": "ASRIH MATHS · 11 min",
+      "url": "https://www.youtube.com/watch?v=VOgaLwOuoQg"
+    },
+    {
+      "id": "yt-1ac-l2-s6",
+      "level": "1AC",
+      "period": "P1",
+      "lessonId": "1ac-l2",
+      "type": "video",
+      "ytId": "LgdX6E5EYuQ",
+      "title": "L2 · Séance 6 — Additionner et soustraire des décimaux et des fractions",
+      "meta": "ASRIH MATHS · 11 min",
+      "url": "https://www.youtube.com/watch?v=LgdX6E5EYuQ"
+    },
+    {
+      "id": "yt-1ac-l2-s7",
+      "level": "1AC",
+      "period": "P1",
+      "lessonId": "1ac-l2",
+      "type": "video",
+      "ytId": "cVibig7baRU",
+      "title": "L2 · Séance 7 — Résoudre un problème avec l’addition et la soustraction",
+      "meta": "ASRIH MATHS · 11 min",
+      "url": "https://www.youtube.com/watch?v=cVibig7baRU"
+    },
+    {
+      "id": "yt-1ac-l2-c3",
+      "level": "1AC",
+      "period": "P1",
+      "lessonId": "1ac-l2",
+      "type": "video",
+      "ytId": "DppY3NbDn1I",
+      "title": "L2 · Consolidation 3 — 6 exercices corrigés",
+      "meta": "ASRIH MATHS · 10 min",
+      "url": "https://www.youtube.com/watch?v=DppY3NbDn1I"
+    },
+    {
+      "id": "yt-1ac-l3-s1",
+      "level": "1AC",
+      "period": "P1",
+      "lessonId": "1ac-l3",
+      "type": "video",
+      "ytId": "hVb2HK3Nbxo",
+      "title": "L3 · Séance 1 — Multiplier des entiers de signes différents",
+      "meta": "ASRIH MATHS · 12 min",
+      "url": "https://www.youtube.com/watch?v=hVb2HK3Nbxo"
+    },
+    {
+      "id": "yt-1ac-l3-s2",
+      "level": "1AC",
+      "period": "P1",
+      "lessonId": "1ac-l3",
+      "type": "video",
+      "ytId": "h8PVAQcmbtU",
+      "title": "L3 · Séance 2 — Multiplier des entiers de même signe",
+      "meta": "ASRIH MATHS · 10 min",
+      "url": "https://www.youtube.com/watch?v=h8PVAQcmbtU"
+    },
+    {
+      "id": "yt-1ac-l3-s3",
+      "level": "1AC",
+      "period": "P1",
+      "lessonId": "1ac-l3",
+      "type": "video",
+      "ytId": "zKNsh0OTPuY",
+      "title": "L3 · Séance 3 — Diviser deux nombres entiers",
+      "meta": "ASRIH MATHS · 11 min",
+      "url": "https://www.youtube.com/watch?v=zKNsh0OTPuY"
+    },
+    {
+      "id": "yt-1ac-l3-s4",
+      "level": "1AC",
+      "period": "P1",
+      "lessonId": "1ac-l3",
+      "type": "video",
+      "ytId": "R4slghVpp0g",
+      "title": "L3 · Séance 4 — Commutativité et associativité de la multiplication",
+      "meta": "ASRIH MATHS · 13 min",
+      "url": "https://www.youtube.com/watch?v=R4slghVpp0g"
+    },
+    {
+      "id": "yt-1ac-l3-s5",
+      "level": "1AC",
+      "period": "P1",
+      "lessonId": "1ac-l3",
+      "type": "video",
+      "ytId": "xdzsv7SG-Dc",
+      "title": "L3 · Séance 5 — Multiplier et diviser des décimaux et des fractions",
+      "meta": "ASRIH MATHS · 11 min",
+      "url": "https://www.youtube.com/watch?v=xdzsv7SG-Dc"
+    },
+    {
+      "id": "yt-1ac-l3-c4",
+      "level": "1AC",
+      "period": "P1",
+      "lessonId": "1ac-l3",
+      "type": "video",
+      "ytId": "6AjSEClxW9Q",
+      "title": "L3 · Consolidation 4 — 5 exercices corrigés (Multiplication & Division)",
+      "meta": "ASRIH MATHS · 10 min",
+      "url": "https://www.youtube.com/watch?v=6AjSEClxW9Q"
+    },
+    {
+      "id": "yt-1ac-l3-s6",
+      "level": "1AC",
+      "period": "P1",
+      "lessonId": "1ac-l3",
+      "type": "video",
+      "ytId": "2dPl_8aP1rw",
+      "title": "L3 · Séance 6 — Priorités des opérations sans parenthèses",
+      "meta": "ASRIH MATHS · 10 min",
+      "url": "https://www.youtube.com/watch?v=2dPl_8aP1rw"
+    },
+    {
+      "id": "yt-1ac-l3-s7",
+      "level": "1AC",
+      "period": "P1",
+      "lessonId": "1ac-l3",
+      "type": "video",
+      "ytId": "rBbvdAce3so",
+      "title": "L3 · Séance 7 — Priorités des opérations avec parenthèses",
+      "meta": "ASRIH MATHS · 12 min",
+      "url": "https://www.youtube.com/watch?v=rBbvdAce3so"
+    },
+    {
+      "id": "yt-1ac-l3-s8",
+      "level": "1AC",
+      "period": "P1",
+      "lessonId": "1ac-l3",
+      "type": "video",
+      "ytId": "WCKV_yKRWdQ",
+      "title": "L3 · Séance 8 — Appliquer la règle de distributivité",
+      "meta": "ASRIH MATHS · 11 min",
+      "url": "https://www.youtube.com/watch?v=WCKV_yKRWdQ"
+    },
+    {
+      "id": "yt-1ac-l3-s9",
+      "level": "1AC",
+      "period": "P1",
+      "lessonId": "1ac-l3",
+      "type": "video",
+      "ytId": "XYN6BB45xeM",
+      "title": "L3 · Séance 9 — Résoudre un problème avec multiplication et division",
+      "meta": "ASRIH MATHS · 10 min",
+      "url": "https://www.youtube.com/watch?v=XYN6BB45xeM"
+    },
+    {
+      "id": "yt-1ac-l3-c5",
+      "level": "1AC",
+      "period": "P1",
+      "lessonId": "1ac-l3",
+      "type": "video",
+      "ytId": "HliladyOK-I",
+      "title": "L3 · Consolidation 5 — Priorités de calcul et distributivité (6 ex.)",
+      "meta": "ASRIH MATHS · 10 min",
+      "url": "https://www.youtube.com/watch?v=HliladyOK-I"
+    },
+    {
+      "id": "yt-1ac-c6-1",
+      "level": "1AC",
+      "period": "P1",
+      "lessonId": "1ac-l3",
+      "type": "video",
+      "ytId": "AF3om5kf7kQ",
+      "title": "Consolidation 6 (Partie 1) — Nombres négatifs : comparer et ranger",
+      "meta": "ASRIH MATHS · 11 min",
+      "url": "https://www.youtube.com/watch?v=AF3om5kf7kQ"
+    },
+    {
+      "id": "yt-1ac-c6-2",
+      "level": "1AC",
+      "period": "P1",
+      "lessonId": "1ac-l3",
+      "type": "video",
+      "ytId": "fi6miqc1xSs",
+      "title": "Consolidation 6 (Partie 2) — Additionner et soustraire des entiers",
+      "meta": "ASRIH MATHS · 11 min",
+      "url": "https://www.youtube.com/watch?v=fi6miqc1xSs"
+    },
+    {
+      "id": "yt-1ac-c6-3",
+      "level": "1AC",
+      "period": "P1",
+      "lessonId": "1ac-l3",
+      "type": "video",
+      "ytId": "fl3SjsS4D3M",
+      "title": "Consolidation 6 (Partie 3) — Expressions numériques et problèmes",
+      "meta": "ASRIH MATHS · 10 min",
+      "url": "https://www.youtube.com/watch?v=fl3SjsS4D3M"
+    },
+    {
+      "id": "yt-1ac-dm1",
+      "level": "1AC",
+      "period": "P1",
+      "lessonId": "1ac-l3",
+      "type": "video",
+      "ytId": "YHvV6L_GT68",
+      "title": "Devoir Maison N° 1 Corrigé — Période 1 (Version 1)",
+      "meta": "ASRIH MATHS · 17 min",
+      "url": "https://www.youtube.com/watch?v=YHvV6L_GT68"
+    },
+    {
+      "id": "yt-1ac-cs1-m1",
+      "level": "1AC",
+      "period": "P1",
+      "lessonId": "1ac-l3",
+      "type": "video",
+      "ytId": "8bHd4QZ6B-M",
+      "title": "Contrôle Surveillé N° 1 Corrigé — Modèle 1 (Complet)",
+      "meta": "ASRIH MATHS · 19 min",
+      "url": "https://www.youtube.com/watch?v=8bHd4QZ6B-M"
+    },
+    {
+      "id": "yt-1ac-cs1-m3",
+      "level": "1AC",
+      "period": "P1",
+      "lessonId": "1ac-l3",
+      "type": "video",
+      "ytId": "Ix8NI0wOzrw",
+      "title": "Contrôle Surveillé N° 1 Corrigé — Modèle 3",
+      "meta": "ASRIH MATHS · 17 min",
+      "url": "https://www.youtube.com/watch?v=Ix8NI0wOzrw"
+    },
+    {
+      "id": "yt-1ac-cs1-m4",
+      "level": "1AC",
+      "period": "P1",
+      "lessonId": "1ac-l3",
+      "type": "video",
+      "ytId": "HKRXvNOAnZY",
+      "title": "Contrôle Surveillé N° 1 Corrigé — Modèle 4",
+      "meta": "ASRIH MATHS · 17 min",
+      "url": "https://www.youtube.com/watch?v=HKRXvNOAnZY"
+    },
+    {
+      "id": "yt-1ac-cs1-26",
+      "level": "1AC",
+      "period": "P1",
+      "lessonId": "1ac-l3",
+      "type": "video",
+      "ytId": "JGa6MbxMGPs",
+      "title": "Contrôle Surveillé N° 1 Corrigé — Période 1 (2026/2027)",
+      "meta": "ASRIH MATHS · 9 min",
+      "url": "https://www.youtube.com/watch?v=JGa6MbxMGPs"
+    },
+    {
+      "id": "yt-1ac-l4-s1",
+      "level": "1AC",
+      "period": "P2",
+      "lessonId": "1ac-l4",
+      "type": "video",
+      "ytId": "UEk0S_IbiAQ",
+      "title": "L4 · Séance 1 — Représenter une quantité par des lettres",
+      "meta": "ASRIH MATHS · 8 min",
+      "url": "https://www.youtube.com/watch?v=UEk0S_IbiAQ"
+    },
+    {
+      "id": "yt-1ac-l4-s2",
+      "level": "1AC",
+      "period": "P2",
+      "lessonId": "1ac-l4",
+      "type": "video",
+      "ytId": "zmBMYX2rrCg",
+      "title": "L4 · Séance 2 — Écrire une expression littérale sans × et ÷",
+      "meta": "ASRIH MATHS · 8 min",
+      "url": "https://www.youtube.com/watch?v=zmBMYX2rrCg"
+    },
+    {
+      "id": "drv-2ac-p1",
+      "level": "2AC",
+      "period": "P1",
+      "type": "drive",
+      "title": "Dossier Drive 2AC · Période 1 (PPT & Vidéos de modelage)",
+      "meta": "Ressources numériques officielles · Collèges Pionniers",
+      "url": "https://drive.google.com/drive/folders/1eMpRjJ66eOZHDsR8M_8rtsVr9pHMJwjZ"
+    },
+    {
+      "id": "drv-2ac-p2",
+      "level": "2AC",
+      "period": "P2",
+      "type": "drive",
+      "title": "Dossier Drive 2AC · Période 2 (PPT & Vidéos de modelage)",
+      "meta": "Ressources numériques officielles · Collèges Pionniers",
+      "url": "https://drive.google.com/drive/folders/1gd8Tw79WgyosKPJ7zFwqKA9FLEK30lxK"
+    },
+    {
+      "id": "drv-2ac-p3",
+      "level": "2AC",
+      "period": "P3",
+      "type": "drive",
+      "title": "Dossier Drive 2AC · Période 3 (PPT & Vidéos de modelage)",
+      "meta": "Ressources numériques officielles · Collèges Pionniers",
+      "url": "https://drive.google.com/drive/folders/1DqfqCXrG71DMJWlXFbxpQiWE8S_k6VBk"
+    },
+    {
+      "id": "drv-2ac-p4",
+      "level": "2AC",
+      "period": "P4",
+      "type": "drive",
+      "title": "Dossier Drive 2AC · Période 4 (PPT & Vidéos de modelage)",
+      "meta": "Ressources numériques officielles · Collèges Pionniers",
+      "url": "https://drive.google.com/drive/folders/1UhbXuIGJcPP9dgm1P9LWo--8FyQYBFhy"
+    },
+    {
+      "id": "drv-2ac-p5",
+      "level": "2AC",
+      "period": "P5",
+      "type": "drive",
+      "title": "Dossier Drive 2AC · Période 5 (PPT & Vidéos de modelage)",
+      "meta": "Ressources numériques officielles · Collèges Pionniers",
+      "url": "https://drive.google.com/drive/folders/1w3lHgNip3slUGoaOI_W3hhzTK-jdYY8E"
+    },
+    {
+      "id": "drv-3ac-p1",
+      "level": "3AC",
+      "period": "P1",
+      "type": "drive",
+      "title": "Dossier Drive 3AC · Période 1 (PPT & Vidéos de modelage)",
+      "meta": "Ressources numériques officielles · Collèges Pionniers",
+      "url": "https://drive.google.com/drive/folders/1uZtXMz559Xh4dIlYaCyWa3uTHEsmLuQl"
+    },
+    {
+      "id": "drv-3ac-p2",
+      "level": "3AC",
+      "period": "P2",
+      "type": "drive",
+      "title": "Dossier Drive 3AC · Période 2 (PPT & Vidéos de modelage)",
+      "meta": "Ressources numériques officielles · Collèges Pionniers",
+      "url": "https://drive.google.com/drive/folders/19k40-tdp191xVjODUW81WA_PnjWgF1jz"
+    },
+    {
+      "id": "drv-3ac-p3",
+      "level": "3AC",
+      "period": "P3",
+      "type": "drive",
+      "title": "Dossier Drive 3AC · Période 3 (PPT & Vidéos de modelage)",
+      "meta": "Ressources numériques officielles · Collèges Pionniers",
+      "url": "https://drive.google.com/drive/folders/1He-Ld6O5FUv5ljFSiJnEi_ea9u8lb39N"
+    },
+    {
+      "id": "drv-3ac-p4",
+      "level": "3AC",
+      "period": "P4",
+      "type": "drive",
+      "title": "Dossier Drive 3AC · Période 4 (PPT & Vidéos de modelage)",
+      "meta": "Ressources numériques officielles · Collèges Pionniers",
+      "url": "https://drive.google.com/drive/folders/1MUgOgUj93uM8bulzc2eXg2D9eq4pzjBa"
+    },
+    {
+      "id": "drv-3ac-p5",
+      "level": "3AC",
+      "period": "P5",
+      "type": "drive",
+      "title": "Dossier Drive 3AC · Période 5 (PPT & Vidéos de modelage)",
+      "meta": "Ressources numériques officielles · Collèges Pionniers",
+      "url": "https://drive.google.com/drive/folders/1jjvyEipYH3kOYR8TQmf5-j2Nv2-JFpbX"
+    }
+  ]
+}
