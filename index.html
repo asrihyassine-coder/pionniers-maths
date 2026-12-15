@@ -1213,26 +1213,33 @@
                 <div id="cms-custom-lessons-list" class="space-y-1.5 pt-2 border-t border-[#C99A3B]/20"></div>
               </div>
 
-              <!-- Card B: Upload File (PDF / Video / Image) or External Link (YouTube / Drive) -->
+              <!-- Card B: Attach Video / PDF / Link directly to any of the 35 Official Lessons -->
               <div class="lg:col-span-6 rounded-3xl glass-card p-5 space-y-3.5 text-xs">
-                <h3 class="font-editorial text-2xl font-bold text-[#042921] dark:text-[#F3D98B]">2. Ajouter un Fichier (PDF, Vidéo, Lien)</h3>
+                <div>
+                  <h3 class="font-editorial text-2xl font-bold text-[#042921] dark:text-[#F3D98B]">2. Associer une Vidéo ou un PDF à une Leçon</h3>
+                  <p class="text-[11px] opacity-75">Toutes les leçons officielles (1AC · 2AC · 3AC) sont déjà prêtes : choisissez la leçon et déposez votre fichier.</p>
+                </div>
                 <div class="grid grid-cols-3 gap-2">
                   <select id="cms-res-lvl" class="px-2.5 py-2 rounded-xl bg-white dark:bg-[#071814] border border-[#C99A3B]/35 font-bold">
-                    <option value="1AC">1AC</option><option value="2AC">2AC</option><option value="3AC">3AC</option>
+                    <option value="1AC">1AC · الأولى</option><option value="2AC">2AC · الثانية</option><option value="3AC">3AC · الثالثة</option>
                   </select>
                   <select id="cms-res-period" class="px-2.5 py-2 rounded-xl bg-white dark:bg-[#071814] border border-[#C99A3B]/35 font-bold">
-                    <option value="P1">P1</option><option value="P2">P2</option><option value="P3">P3</option><option value="P4">P4</option><option value="P5">P5</option>
+                    <option value="P1">Période 1</option><option value="P2">Période 2</option><option value="P3">Période 3</option><option value="P4">Période 4</option><option value="P5">Période 5</option>
                   </select>
                   <select id="cms-res-type" class="px-2.5 py-2 rounded-xl bg-white dark:bg-[#071814] border border-[#C99A3B]/35 font-bold">
-                    <option value="pdf">Fiche PDF</option>
                     <option value="video">Vidéo MP4</option>
-                    <option value="link">Lien YouTube/Drive</option>
+                    <option value="pdf">Fiche PDF</option>
+                    <option value="link">Lien YouTube / Drive</option>
                   </select>
                 </div>
-                <input id="cms-res-title" type="text" placeholder="Titre de la ressource (ex : Série N°1 - Thalès PDF)" class="w-full px-3 py-2.5 rounded-xl bg-white dark:bg-[#071814] border border-[#C99A3B]/35 font-bold" />
+                <div>
+                  <label class="block font-bold mb-1 text-[#042921] dark:text-[#F3D98B]">Leçon officielle (programmation 2026/2027)</label>
+                  <select id="cms-res-lesson" class="w-full px-3 py-2.5 rounded-xl bg-white dark:bg-[#071814] border-2 border-[#C99A3B]/55 font-extrabold"></select>
+                </div>
+                <input id="cms-res-title" type="text" placeholder="Titre (optionnel — rempli automatiquement selon la leçon)" class="w-full px-3 py-2 rounded-xl bg-white dark:bg-[#071814] border border-[#C99A3B]/35 font-semibold" />
                 <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
                   <div>
-                    <label class="block font-bold mb-1 opacity-75">Importer un fichier local</label>
+                    <label class="block font-bold mb-1 opacity-75">Importer Vidéo MP4 ou PDF</label>
                     <input id="cms-res-file" type="file" accept=".pdf,video/*,image/*" class="w-full text-[11px] file:mr-2 file:py-1.5 file:px-3 file:rounded-lg file:border-0 file:bg-[#042921] file:text-[#F3D98B] file:font-bold" />
                   </div>
                   <div>
@@ -1240,7 +1247,7 @@
                     <input id="cms-res-url" type="url" placeholder="https://youtu.be/... ou Drive" class="w-full px-3 py-2 rounded-xl bg-white dark:bg-[#071814] border border-[#C99A3B]/35 font-medium" />
                   </div>
                 </div>
-                <button id="btn-cms-add-res" class="btn-royal-gold w-full py-2.5 rounded-xl font-extrabold">Publier dans la Médiathèque</button>
+                <button id="btn-cms-add-res" class="btn-royal-gold w-full py-2.5 rounded-xl font-extrabold">Associer et Publier dans la Leçon</button>
 
                 <!-- Change Password Mini-Box -->
                 <div class="pt-3 border-t border-[#C99A3B]/25 space-y-2">
@@ -2095,8 +2102,22 @@
             </button>
           </div>
         </div>
-        <div class="p-5 sm:p-6 space-y-2.5">
-          <div class="flex items-center justify-between text-xs font-bold text-slate-500 dark:text-slate-400 mb-2">
+        <div class="p-5 sm:p-6 space-y-3">
+          ${(() => {
+            const attached = (state.resources || []).filter(r => r.lessonId === activeLesson.id);
+            if (!attached.length) return '';
+            return `
+              <div class="p-3.5 rounded-2xl bg-[#F5EFE4] dark:bg-[#071814] border border-[#C99A3B]/40 space-y-2">
+                <div class="text-[10px] font-extrabold uppercase tracking-wider text-[#042921] dark:text-[#F3D98B]">Ressources du Professeur pour cette leçon (${attached.length})</div>
+                <div class="flex flex-wrap gap-2">
+                  ${attached.map(r => {
+                    const href = r.objectUrl || r.url || '#';
+                    return `<a href="${href}" target="_blank" rel="noopener" class="px-3.5 py-2 rounded-xl text-xs font-extrabold bg-[#042921] hover:bg-[#073D31] text-[#F3D98B] border border-[#C99A3B]/45 inline-flex items-center gap-1.5 transition-colors">${r.type === 'video' ? '▶' : '📄'} <span>${r.title}</span></a>`;
+                  }).join('')}
+                </div>
+              </div>`;
+          })()}
+          <div class="flex items-center justify-between text-xs font-bold text-slate-500 dark:text-slate-400 mb-1">
             <span>Feuille de route officielle des tâches (cliquez pour valider)</span>
             <span>+15 XP / tâche</span>
           </div>
@@ -3546,6 +3567,8 @@
     if (btnEleveQuiz) btnEleveQuiz.addEventListener('click', () => {
       state.view = 'arene';
       saveState();
+      syncUI();
+    });
 
     // =========================================================================
     // KATEX TYPESETTING HELPER (REAL PUBLICATION-GRADE LATEX MATH)
@@ -4202,27 +4225,49 @@
       toast(`Leçon ajoutée dans ${level} (${period}) !`, 'emerald');
     });
 
-    // Add Resource (File or URL) handler
+    // Populate Official Lessons dropdown inside CMS Card 2
+    function populateCmsLessonSelect() {
+      const lvl = document.getElementById('cms-res-lvl')?.value || state.level;
+      const perId = document.getElementById('cms-res-period')?.value || 'P1';
+      const sel = document.getElementById('cms-res-lesson');
+      if (!sel) return;
+      const per = (PROGRAM[lvl] || []).find(p => p.id === perId) || (PROGRAM[lvl] || [])[0];
+      const lessons = per ? per.lessons : [];
+      sel.innerHTML = lessons.map(l => `<option value="${l.id}">${l.title}</option>`).join('');
+    }
+    document.getElementById('cms-res-lvl')?.addEventListener('change', populateCmsLessonSelect);
+    document.getElementById('cms-res-period')?.addEventListener('change', populateCmsLessonSelect);
+    const _origRenderCms = renderCmsPanel;
+    renderCmsPanel = function() { _origRenderCms(); populateCmsLessonSelect(); };
+
+    // Add Resource (File or URL) directly linked to the chosen Official Lesson
     document.getElementById('btn-cms-add-res')?.addEventListener('click', () => {
       if (!adminUnlocked) return requestAdminUnlock();
       const level = document.getElementById('cms-res-lvl').value;
       const period = document.getElementById('cms-res-period').value;
+      const lessonSel = document.getElementById('cms-res-lesson');
+      const lessonId = lessonSel?.value || '';
+      const lessonTitle = lessonSel?.options[lessonSel.selectedIndex]?.text || '';
       const type = document.getElementById('cms-res-type').value;
-      const title = document.getElementById('cms-res-title').value.trim();
+      const customTitle = document.getElementById('cms-res-title').value.trim();
       const fileInput = document.getElementById('cms-res-file');
       const file = fileInput?.files?.[0];
       const extUrl = (document.getElementById('cms-res-url')?.value || '').trim();
-      if (!title && !file) return toast('Entrez un titre ou choisissez un fichier.', 'gold');
+      if (!file && !extUrl) return toast('Choisissez un fichier (Vidéo/PDF) ou collez un lien.', 'gold');
 
-      const finalTitle = title || file.name;
+      const detectedType = file && file.type.startsWith('video') ? 'video' : (file && file.type === 'application/pdf' ? 'pdf' : type);
+      const prefix = detectedType === 'video' ? 'Vidéo' : detectedType === 'pdf' ? 'PDF' : 'Ressource';
+      const finalTitle = customTitle || `${prefix} — ${lessonTitle || (file ? file.name : 'Cours')}`;
       const objectUrl = file ? URL.createObjectURL(file) : null;
       state.resources.unshift({
         id: 'res_' + Date.now(),
         level,
         period,
-        type: file && file.type.startsWith('video') ? 'video' : (file && file.type === 'application/pdf' ? 'pdf' : type),
+        lessonId,
+        lessonTitle,
+        type: detectedType,
         title: finalTitle,
-        meta: file ? `${(file.size / 1024 / 1024).toFixed(2)} Mo · Fichier local` : 'Lien externe vérifié',
+        meta: file ? `${lessonTitle} · ${(file.size / 1024 / 1024).toFixed(2)} Mo` : `${lessonTitle} · Lien externe`,
         url: extUrl || '',
         objectUrl
       });
@@ -4230,7 +4275,7 @@
       document.getElementById('cms-res-url').value = '';
       if (fileInput) fileInput.value = '';
       saveState();
-      toast(`Ressource « ${finalTitle} » publiée dans la Médiathèque !`, 'emerald');
+      toast(`Fichier associé à « ${lessonTitle} » !`, 'emerald');
     });
 
     // Change Password handler
@@ -4245,32 +4290,7 @@
     });
 
 
-      // Expose all module renderers globally so syncUI(), renderArene(), and renderStudio() can invoke them
-      Object.assign(window, {
-        getAllLessonsForLevel,
-        renderFichePedagogique,
-        renderProfesseur,
-        typesetMath,
-        renderSocraticCoach,
-        updatePomoUI,
-        speakFrenchMath,
-        renderPrereqTree,
-        renderDuelClasse,
-        renderMarocProblems,
-        renderScanCorrection,
-        applyCustomLessonsToProgram,
-        requestAdminUnlock,
-        renderCmsPanel,
-        drawWhiteboardFrame,
-        renderRegionalSimulator,
-        renderFlashcardsDeck,
-        renderDiagnosticGroups,
-        renderSerieQrSheet,
-        renderParentReport
-      });
 
-      syncUI();
-    });
 
 
     // =========================================================================
@@ -4685,6 +4705,30 @@
       const ds = document.getElementById('ds-print-sheet'), src = document.getElementById('rp-preview');
       if (ds && src) { const old = ds.innerHTML; ds.innerHTML = src.innerHTML; window.print(); setTimeout(() => ds.innerHTML = old, 500); }
     });
+
+      // Expose all module renderers globally so syncUI(), renderArene(), and renderStudio() can invoke them
+      Object.assign(window, {
+        getAllLessonsForLevel,
+        renderFichePedagogique,
+        renderProfesseur,
+        typesetMath,
+        renderSocraticCoach,
+        updatePomoUI,
+        speakFrenchMath,
+        renderPrereqTree,
+        renderDuelClasse,
+        renderMarocProblems,
+        renderScanCorrection,
+        applyCustomLessonsToProgram,
+        requestAdminUnlock,
+        renderCmsPanel,
+        drawWhiteboardFrame,
+        renderRegionalSimulator,
+        renderFlashcardsDeck,
+        renderDiagnosticGroups,
+        renderSerieQrSheet,
+        renderParentReport
+      });
 
       syncUI();
     });

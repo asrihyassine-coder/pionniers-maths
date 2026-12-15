@@ -1,4 +1,4 @@
-const CACHE_NAME = 'pionniers-maths-maroc-v1';
+const CACHE_NAME = 'pionniers-maths-maroc-v4';
 const CORE_ASSETS = ['./', './index.html', './manifest.json'];
 
 self.addEventListener('install', (e) => {
