@@ -4244,6 +4244,31 @@
       toast('Nouveau mot de passe professeur enregistré !', 'emerald');
     });
 
+
+      // Expose all module renderers globally so syncUI(), renderArene(), and renderStudio() can invoke them
+      Object.assign(window, {
+        getAllLessonsForLevel,
+        renderFichePedagogique,
+        renderProfesseur,
+        typesetMath,
+        renderSocraticCoach,
+        updatePomoUI,
+        speakFrenchMath,
+        renderPrereqTree,
+        renderDuelClasse,
+        renderMarocProblems,
+        renderScanCorrection,
+        applyCustomLessonsToProgram,
+        requestAdminUnlock,
+        renderCmsPanel,
+        drawWhiteboardFrame,
+        renderRegionalSimulator,
+        renderFlashcardsDeck,
+        renderDiagnosticGroups,
+        renderSerieQrSheet,
+        renderParentReport
+      });
+
       syncUI();
     });
 
