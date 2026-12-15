@@ -128,7 +128,7 @@
         rgba(3, 32, 25, 0.04) 100%);
     }
     .hero-mega-title {
-      font-size: clamp(2.15rem, 4.1vw, 3.45rem);
+      font-size: clamp(1.85rem, 3.6vw, 3.25rem);
       line-height: 1.04;
       letter-spacing: -0.015em;
       text-shadow: 0 4px 24px rgba(0, 0, 0, 0.48);
@@ -239,8 +239,37 @@
       box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.08);
     }
 
+
+    /* === ZERO-OVERFLOW ARCHITECTURAL CONTAINMENT === */
+    html, body {
+      overflow-x: hidden;
+      max-width: 100vw;
+    }
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+    #app-main-wrap, main, section, .glass-card, .prof-panel, .royal-banner-ribbon, .royal-hero-frame {
+      min-width: 0;
+      max-width: 100%;
+    }
+    .glass-card, .royal-banner-ribbon {
+      overflow: hidden;
+    }
+    .grid > * {
+      min-width: 0;
+    }
+    select, input, textarea {
+      max-width: 100%;
+      min-width: 0;
+    }
+    select {
+      text-overflow: ellipsis;
+    }
+
   </style>
   <link rel="manifest" href="./manifest.json" />
+  <link rel="apple-touch-icon" href="./icon-192.png" />
+  <link rel="icon" type="image/png" href="./icon-192.png" />
 </head>
 <body class="bg-[#F5EFE4] text-[#16221F] dark:bg-[#06110F] dark:text-[#EEF2F0] min-h-screen math-grid transition-colors duration-300">
   <!-- Ambient Background -->
@@ -1169,94 +1198,98 @@
             </button>
           </div>
 
-          <!-- Unlocked CMS Workspace -->
+          <!-- Unlocked CMS Workspace: UNPRECEDENTED 35-LESSON 4-SLOT CONTENT STUDIO -->
           <div id="cms-unlocked-box" class="hidden space-y-5">
+            <!-- Top Admin Status & Quick Filter Bar -->
             <div class="rounded-2xl royal-banner-ribbon p-4 flex flex-wrap items-center justify-between gap-3 text-xs">
-              <div class="flex items-center gap-2.5">
-                <span class="px-3 py-1 rounded-full bg-emerald-600 text-white font-extrabold">🔓 Mode Administration Actif</span>
-                <span class="font-bold text-[#042921] dark:text-emerald-100">Toutes vos ajouts (leçons & fichiers) sont enregistrés automatiquement.</span>
+              <div class="flex flex-wrap items-center gap-2.5 min-w-0">
+                <span class="px-3 py-1 rounded-full bg-emerald-600 text-white font-extrabold whitespace-nowrap">🔓 Studio Contenu Actif</span>
+                <span class="font-bold text-[#042921] dark:text-emerald-100">Les 35 leçons officielles sont prêtes : cliquez sur un emplacement (Cours PDF, Vidéo, Série ou Devoir) pour y déposer votre fichier.</span>
               </div>
-              <button id="btn-cms-lock" class="px-4 py-2 rounded-full font-extrabold bg-[#9F1239] hover:bg-[#BE123C] text-white flex items-center gap-1.5">
+              <button id="btn-cms-lock" class="px-4 py-2 rounded-full font-extrabold bg-[#9F1239] hover:bg-[#BE123C] text-white flex items-center gap-1.5 shrink-0 whitespace-nowrap">
                 <i data-lucide="lock" class="w-3.5 h-3.5"></i><span>Verrouiller (قفل)</span>
               </button>
             </div>
 
-            <div class="grid grid-cols-1 lg:grid-cols-12 gap-5">
-              <!-- Card A: Add New Lesson & Tasks -->
-              <div class="lg:col-span-6 rounded-3xl glass-card p-5 space-y-3.5 text-xs">
-                <h3 class="font-editorial text-2xl font-bold text-[#042921] dark:text-[#F3D98B]">1. Ajouter une Leçon & ses Tâches</h3>
-                <div class="grid grid-cols-2 gap-2.5">
-                  <div>
-                    <label class="block font-bold mb-1 opacity-75">Niveau</label>
-                    <select id="cms-lvl" class="w-full px-3 py-2 rounded-xl bg-white dark:bg-[#071814] border border-[#C99A3B]/35 font-bold">
-                      <option value="1AC">1AC · الأولى إعدادي</option>
-                      <option value="2AC">2AC · الثانية إعدادي</option>
-                      <option value="3AC">3AC · الثالثة إعدادي</option>
-                    </select>
-                  </div>
-                  <div>
-                    <label class="block font-bold mb-1 opacity-75">Période</label>
-                    <select id="cms-period" class="w-full px-3 py-2 rounded-xl bg-white dark:bg-[#071814] border border-[#C99A3B]/35 font-bold">
-                      <option value="P1">Période 1</option><option value="P2">Période 2</option><option value="P3">Période 3</option><option value="P4">Période 4</option><option value="P5">Période 5</option>
-                    </select>
-                  </div>
-                </div>
+            <!-- Level & Period Selector Bar for the Visual Lesson Matrix -->
+            <div class="rounded-3xl glass-card p-5 space-y-4">
+              <div class="flex flex-wrap items-center justify-between gap-3 border-b border-[#C99A3B]/25 pb-3.5">
                 <div>
-                  <label class="block font-bold mb-1 opacity-75">Titre de la leçon (عنوان الدرس)</label>
-                  <input id="cms-lesson-title" type="text" placeholder="Ex : Leçon 14 : Proportionnalité avancée" class="w-full px-3 py-2.5 rounded-xl bg-white dark:bg-[#071814] border border-[#C99A3B]/35 font-bold" />
+                  <div class="text-[10px] font-extrabold uppercase tracking-[0.16em] text-[#C99A3B]">Programmation Officielle 2026–2027 · إدارة ملفات الدروس</div>
+                  <h3 class="font-editorial text-2xl font-bold text-[#042921] dark:text-[#F3D98B]">Bibliothèque Visuelle par Leçon (Cours · Vidéo · Série · Devoir)</h3>
                 </div>
-                <div>
-                  <label class="block font-bold mb-1 opacity-75">Tâches officielles (une tâche par ligne)</label>
-                  <textarea id="cms-lesson-tasks" rows="4" placeholder="T1 · Reconnaître un tableau de proportionnalité&#10;T2 · Calculer le coefficient k&#10;C1 · Consolidation et problèmes" class="w-full px-3 py-2 rounded-xl bg-white dark:bg-[#071814] border border-[#C99A3B]/35 font-medium"></textarea>
+                <div class="flex flex-wrap items-center gap-2 text-xs">
+                  <select id="cms-res-lvl" class="px-3 py-2 rounded-xl bg-white dark:bg-[#071814] border border-[#C99A3B]/45 font-extrabold">
+                    <option value="1AC">1AC · الأولى إعدادي</option>
+                    <option value="2AC">2AC · الثانية إعدادي</option>
+                    <option value="3AC">3AC · الثالثة إعدادي</option>
+                  </select>
+                  <select id="cms-res-period" class="px-3 py-2 rounded-xl bg-white dark:bg-[#071814] border border-[#C99A3B]/45 font-extrabold">
+                    <option value="P1">Période 1</option>
+                    <option value="P2">Période 2</option>
+                    <option value="P3">Période 3</option>
+                    <option value="P4">Période 4</option>
+                    <option value="P5">Période 5</option>
+                  </select>
                 </div>
-                <button id="btn-cms-add-lesson" class="btn-royal-emerald w-full py-2.5 rounded-xl font-extrabold">Ajouter la leçon au Parcours Officiel</button>
-                <div id="cms-custom-lessons-list" class="space-y-1.5 pt-2 border-t border-[#C99A3B]/20"></div>
               </div>
 
-              <!-- Card B: Attach Video / PDF / Link directly to any of the 35 Official Lessons -->
-              <div class="lg:col-span-6 rounded-3xl glass-card p-5 space-y-3.5 text-xs">
-                <div>
-                  <h3 class="font-editorial text-2xl font-bold text-[#042921] dark:text-[#F3D98B]">2. Associer une Vidéo ou un PDF à une Leçon</h3>
-                  <p class="text-[11px] opacity-75">Toutes les leçons officielles (1AC · 2AC · 3AC) sont déjà prêtes : choisissez la leçon et déposez votre fichier.</p>
+              <!-- Quick-Attach Drawer (appears when clicking any slot on any official lesson!) -->
+              <div id="cms-attach-drawer" class="hidden p-4 rounded-2xl bg-[#F5EFE4] dark:bg-[#071814] border-2 border-[#C99A3B]/60 space-y-3 text-xs anim-rise">
+                <div class="flex flex-wrap items-center justify-between gap-2">
+                  <div class="min-w-0">
+                    <span id="cms-slot-badge" class="px-2.5 py-0.5 rounded-full text-[10px] font-extrabold bg-[#042921] text-[#F3D98B] uppercase">Cours PDF</span>
+                    <div id="cms-slot-lesson-name" class="font-extrabold text-sm text-[#042921] dark:text-white mt-1">Leçon sélectionnée</div>
+                  </div>
+                  <button id="btn-cms-close-drawer" class="px-2.5 py-1 rounded-lg bg-slate-200 dark:bg-white/10 font-bold">✕ Fermer</button>
                 </div>
-                <div class="grid grid-cols-3 gap-2">
-                  <select id="cms-res-lvl" class="px-2.5 py-2 rounded-xl bg-white dark:bg-[#071814] border border-[#C99A3B]/35 font-bold">
-                    <option value="1AC">1AC · الأولى</option><option value="2AC">2AC · الثانية</option><option value="3AC">3AC · الثالثة</option>
-                  </select>
-                  <select id="cms-res-period" class="px-2.5 py-2 rounded-xl bg-white dark:bg-[#071814] border border-[#C99A3B]/35 font-bold">
-                    <option value="P1">Période 1</option><option value="P2">Période 2</option><option value="P3">Période 3</option><option value="P4">Période 4</option><option value="P5">Période 5</option>
-                  </select>
-                  <select id="cms-res-type" class="px-2.5 py-2 rounded-xl bg-white dark:bg-[#071814] border border-[#C99A3B]/35 font-bold">
-                    <option value="video">Vidéo MP4</option>
-                    <option value="pdf">Fiche PDF</option>
-                    <option value="link">Lien YouTube / Drive</option>
-                  </select>
-                </div>
-                <div>
-                  <label class="block font-bold mb-1 text-[#042921] dark:text-[#F3D98B]">Leçon officielle (programmation 2026/2027)</label>
-                  <select id="cms-res-lesson" class="w-full px-3 py-2.5 rounded-xl bg-white dark:bg-[#071814] border-2 border-[#C99A3B]/55 font-extrabold"></select>
-                </div>
-                <input id="cms-res-title" type="text" placeholder="Titre (optionnel — rempli automatiquement selon la leçon)" class="w-full px-3 py-2 rounded-xl bg-white dark:bg-[#071814] border border-[#C99A3B]/35 font-semibold" />
-                <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
-                  <div>
-                    <label class="block font-bold mb-1 opacity-75">Importer Vidéo MP4 ou PDF</label>
+                <div class="grid grid-cols-1 md:grid-cols-12 gap-3 items-end">
+                  <div class="md:col-span-4 min-w-0">
+                    <label class="block font-bold mb-1 opacity-80">Importer un fichier (PDF / MP4 / Image)</label>
                     <input id="cms-res-file" type="file" accept=".pdf,video/*,image/*" class="w-full text-[11px] file:mr-2 file:py-1.5 file:px-3 file:rounded-lg file:border-0 file:bg-[#042921] file:text-[#F3D98B] file:font-bold" />
                   </div>
-                  <div>
-                    <label class="block font-bold mb-1 opacity-75">Ou coller un lien (YouTube / Drive)</label>
-                    <input id="cms-res-url" type="url" placeholder="https://youtu.be/... ou Drive" class="w-full px-3 py-2 rounded-xl bg-white dark:bg-[#071814] border border-[#C99A3B]/35 font-medium" />
+                  <div class="md:col-span-5 min-w-0">
+                    <label class="block font-bold mb-1 opacity-80">Ou coller un lien (YouTube / Google Drive / Blogger)</label>
+                    <input id="cms-res-url" type="url" placeholder="https://youtu.be/... ou https://drive.google.com/..." class="w-full px-3 py-2 rounded-xl bg-white dark:bg-[#04120F] border border-[#C99A3B]/40 font-medium" />
+                  </div>
+                  <div class="md:col-span-3 min-w-0">
+                    <button id="btn-cms-add-res" class="btn-royal-gold w-full py-2.5 rounded-xl font-extrabold">Publier ce fichier</button>
                   </div>
                 </div>
-                <button id="btn-cms-add-res" class="btn-royal-gold w-full py-2.5 rounded-xl font-extrabold">Associer et Publier dans la Leçon</button>
+                <input id="cms-res-title" type="text" placeholder="Titre personnalisé (optionnel — rempli automatiquement avec le titre officiel de la leçon)" class="w-full px-3 py-2 rounded-xl bg-white dark:bg-[#04120F] border border-[#C99A3B]/30 font-medium" />
+                <select id="cms-res-lesson" class="hidden"></select>
+                <select id="cms-res-type" class="hidden"><option value="cours">cours</option><option value="video">video</option><option value="serie">serie</option><option value="devoir">devoir</option></select>
+              </div>
 
-                <!-- Change Password Mini-Box -->
-                <div class="pt-3 border-t border-[#C99A3B]/25 space-y-2">
-                  <div class="font-extrabold text-[#042921] dark:text-[#F3D98B]">Changer le mot de passe professeur</div>
-                  <div class="flex gap-2">
-                    <input id="cms-new-pwd" type="password" placeholder="Nouveau mot de passe (min. 4 car.)" class="flex-1 px-3 py-2 rounded-xl bg-white dark:bg-[#071814] border border-[#C99A3B]/35 font-bold" />
-                    <button id="btn-cms-save-pwd" class="px-4 py-2 rounded-xl font-extrabold bg-[#042921] text-[#F3D98B] border border-[#C99A3B]/40">Enregistrer</button>
-                  </div>
+              <!-- Visual Official Lessons Matrix (all official lessons of active level & period with 4 slots each!) -->
+              <div id="cms-lessons-matrix" class="space-y-3"></div>
+            </div>
+
+            <!-- Secondary Row: Add Custom Lesson + Change Password (cleanly contained 2-column grid) -->
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-5">
+              <div class="lg:col-span-7 rounded-3xl glass-card p-5 space-y-3 text-xs">
+                <h4 class="font-editorial text-xl font-bold text-[#042921] dark:text-[#F3D98B]">Ajouter une Leçon Supplémentaire (Optionnel)</h4>
+                <div class="grid grid-cols-2 gap-2.5">
+                  <select id="cms-lvl" class="w-full px-3 py-2 rounded-xl bg-white dark:bg-[#071814] border border-[#C99A3B]/35 font-bold">
+                    <option value="1AC">1AC</option><option value="2AC">2AC</option><option value="3AC">3AC</option>
+                  </select>
+                  <select id="cms-period" class="w-full px-3 py-2 rounded-xl bg-white dark:bg-[#071814] border border-[#C99A3B]/35 font-bold">
+                    <option value="P1">Période 1</option><option value="P2">Période 2</option><option value="P3">Période 3</option><option value="P4">Période 4</option><option value="P5">Période 5</option>
+                  </select>
                 </div>
+                <input id="cms-lesson-title" type="text" placeholder="Titre de la leçon supplémentaire..." class="w-full px-3 py-2 rounded-xl bg-white dark:bg-[#071814] border border-[#C99A3B]/35 font-bold" />
+                <textarea id="cms-lesson-tasks" rows="2" placeholder="Tâches (une par ligne)..." class="w-full px-3 py-2 rounded-xl bg-white dark:bg-[#071814] border border-[#C99A3B]/35 font-medium"></textarea>
+                <button id="btn-cms-add-lesson" class="btn-royal-emerald px-5 py-2 rounded-full font-extrabold">Ajouter au Parcours</button>
+                <div id="cms-custom-lessons-list" class="space-y-1.5 pt-2"></div>
+              </div>
+
+              <div class="lg:col-span-5 rounded-3xl glass-card p-5 space-y-3 text-xs flex flex-col justify-between">
+                <div class="space-y-2.5">
+                  <h4 class="font-editorial text-xl font-bold text-[#042921] dark:text-[#F3D98B]">Sécurité · Mot de Passe Professeur</h4>
+                  <p class="opacity-75 leading-relaxed">Modifiez votre mot de passe administrateur à tout moment. N'oubliez pas de cliquer sur « Verrouiller » avant de partager votre écran.</p>
+                  <input id="cms-new-pwd" type="password" placeholder="Nouveau mot de passe (min. 4 car.)" class="w-full px-3 py-2.5 rounded-xl bg-white dark:bg-[#071814] border border-[#C99A3B]/35 font-bold" />
+                </div>
+                <button id="btn-cms-save-pwd" class="btn-royal-gold w-full py-2.5 rounded-xl font-extrabold">Enregistrer le nouveau mot de passe</button>
               </div>
             </div>
           </div>
@@ -3277,8 +3310,31 @@
         };
         reader.readAsText(f);
       });
-      document.getElementById('btn-pwa-info').addEventListener('click', () => {
-        toast('Sur mobile : Menu navigateur → « Ajouter à l\'écran d\'accueil » pour installer en App !');
+      // Real Native PWA Install (Android / Chrome / Edge) + iOS Safari Guide
+      let deferredInstallPrompt = null;
+      window.addEventListener('beforeinstallprompt', (e) => {
+        e.preventDefault();
+        deferredInstallPrompt = e;
+        const btn = document.getElementById('btn-pwa-info');
+        if (btn) btn.querySelector('span').textContent = 'Installer l\'App maintenant';
+      });
+      window.addEventListener('appinstalled', () => {
+        deferredInstallPrompt = null;
+        toast('Application Pionniers Maths installée sur votre appareil !', 'emerald');
+      });
+      document.getElementById('btn-pwa-info').addEventListener('click', async () => {
+        if (deferredInstallPrompt) {
+          deferredInstallPrompt.prompt();
+          const { outcome } = await deferredInstallPrompt.userChoice;
+          if (outcome === 'accepted') toast('Installation en cours...', 'emerald');
+          deferredInstallPrompt = null;
+        } else {
+          const isIOS = /iPad|iPhone|iPod/.test(navigator.userAgent);
+          const msg = isIOS
+            ? 'Sur iPhone/iPad (Safari) : appuyez sur Partager (⬆) puis « Sur l\'écran d\'accueil ».'
+            : 'Dans Chrome/Edge : cliquez sur l\'icône d\'installation dans la barre d\'adresse ou Menu (⋮) → « Installer l\'application ».';
+          toast(msg, 'gold');
+        }
       });
 
 
@@ -4225,57 +4281,112 @@
       toast(`Leçon ajoutée dans ${level} (${period}) !`, 'emerald');
     });
 
-    // Populate Official Lessons dropdown inside CMS Card 2
-    function populateCmsLessonSelect() {
+    // Visual 35-Lesson 4-Slot Matrix (Cours PDF · Vidéo · Série · Devoir)
+    const CMS_SLOTS = [
+      { key: 'cours', label: 'Cours PDF', icon: '📄', ar: 'ملف الدرس' },
+      { key: 'video', label: 'Vidéo / Capsule', icon: '🎬', ar: 'فيديو الدرس' },
+      { key: 'serie', label: 'Série Exercices', icon: '📝', ar: 'سلسلة تمارين' },
+      { key: 'devoir', label: 'Devoir / Corrigé', icon: '📋', ar: 'فرض وتصحيح' }
+    ];
+    let activeCmsTarget = { lessonId: '', lessonTitle: '', slotKey: 'cours', slotLabel: 'Cours PDF' };
+
+    function renderCmsLessonsMatrix() {
       const lvl = document.getElementById('cms-res-lvl')?.value || state.level;
       const perId = document.getElementById('cms-res-period')?.value || 'P1';
-      const sel = document.getElementById('cms-res-lesson');
-      if (!sel) return;
+      const matrix = document.getElementById('cms-lessons-matrix');
+      if (!matrix) return;
       const per = (PROGRAM[lvl] || []).find(p => p.id === perId) || (PROGRAM[lvl] || [])[0];
       const lessons = per ? per.lessons : [];
-      sel.innerHTML = lessons.map(l => `<option value="${l.id}">${l.title}</option>`).join('');
-    }
-    document.getElementById('cms-res-lvl')?.addEventListener('change', populateCmsLessonSelect);
-    document.getElementById('cms-res-period')?.addEventListener('change', populateCmsLessonSelect);
-    const _origRenderCms = renderCmsPanel;
-    renderCmsPanel = function() { _origRenderCms(); populateCmsLessonSelect(); };
 
-    // Add Resource (File or URL) directly linked to the chosen Official Lesson
+      matrix.innerHTML = lessons.map(l => {
+        const resForLesson = (state.resources || []).filter(r => r.lessonId === l.id);
+        return `
+          <div class="p-4 rounded-2xl bg-white/80 dark:bg-white/[0.04] border border-[#C99A3B]/28 space-y-3">
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <div class="font-extrabold text-xs sm:text-sm text-[#042921] dark:text-white">${l.title}</div>
+              <span class="px-2.5 py-0.5 rounded-full text-[10px] font-extrabold bg-[#042921]/10 dark:bg-[#E8C46A]/15 text-[#042921] dark:text-[#F3D98B] whitespace-nowrap">${resForLesson.length} fichier(s)</span>
+            </div>
+            <div class="grid grid-cols-2 lg:grid-cols-4 gap-2">
+              ${CMS_SLOTS.map(sl => {
+                const match = resForLesson.find(r => (r.slotKey || r.type) === sl.key);
+                return `
+                  <button data-slot-lid="${l.id}" data-slot-ltitle="${l.title.replace(/"/g, '&quot;')}" data-slot-key="${sl.key}" data-slot-label="${sl.label}" class="cms-slot-btn p-2.5 rounded-xl border text-left transition-all flex items-center justify-between gap-2 ${
+                    match
+                      ? 'bg-emerald-600/12 border-emerald-500/45 text-emerald-800 dark:text-emerald-200'
+                      : 'bg-white dark:bg-[#071814] border-[#C99A3B]/30 hover:border-[#C99A3B] text-[#16221F] dark:text-slate-200'
+                  }">
+                    <div class="min-w-0">
+                      <div class="text-[11px] font-extrabold truncate">${sl.icon} ${sl.label}</div>
+                      <div class="text-[10px] opacity-75 truncate">${match ? '✓ Publié (modifier)' : '+ ' + sl.ar}</div>
+                    </div>
+                  </button>`;
+              }).join('')}
+            </div>
+          </div>`;
+      }).join('');
+
+      matrix.querySelectorAll('.cms-slot-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          activeCmsTarget = {
+            lessonId: btn.dataset.slotLid,
+            lessonTitle: btn.dataset.slotLtitle,
+            slotKey: btn.dataset.slotKey,
+            slotLabel: btn.dataset.slotLabel
+          };
+          const drawer = document.getElementById('cms-attach-drawer');
+          document.getElementById('cms-slot-badge').textContent = activeCmsTarget.slotLabel;
+          document.getElementById('cms-slot-lesson-name').textContent = activeCmsTarget.lessonTitle;
+          if (drawer) { drawer.classList.remove('hidden'); drawer.scrollIntoView({ behavior: 'smooth', block: 'nearest' }); }
+        });
+      });
+    }
+
+    document.getElementById('btn-cms-close-drawer')?.addEventListener('click', () => {
+      document.getElementById('cms-attach-drawer')?.classList.add('hidden');
+    });
+    document.getElementById('cms-res-lvl')?.addEventListener('change', renderCmsLessonsMatrix);
+    document.getElementById('cms-res-period')?.addEventListener('change', renderCmsLessonsMatrix);
+    const _origRenderCms = renderCmsPanel;
+    renderCmsPanel = function() { _origRenderCms(); renderCmsLessonsMatrix(); };
+
+    // Add Resource directly into the chosen Official Lesson & Slot (Cours PDF, Vidéo, Série, Devoir)
     document.getElementById('btn-cms-add-res')?.addEventListener('click', () => {
       if (!adminUnlocked) return requestAdminUnlock();
       const level = document.getElementById('cms-res-lvl').value;
       const period = document.getElementById('cms-res-period').value;
-      const lessonSel = document.getElementById('cms-res-lesson');
-      const lessonId = lessonSel?.value || '';
-      const lessonTitle = lessonSel?.options[lessonSel.selectedIndex]?.text || '';
-      const type = document.getElementById('cms-res-type').value;
       const customTitle = document.getElementById('cms-res-title').value.trim();
       const fileInput = document.getElementById('cms-res-file');
       const file = fileInput?.files?.[0];
       const extUrl = (document.getElementById('cms-res-url')?.value || '').trim();
-      if (!file && !extUrl) return toast('Choisissez un fichier (Vidéo/PDF) ou collez un lien.', 'gold');
+      if (!file && !extUrl) return toast('Importez un fichier (PDF/Vidéo) ou collez un lien.', 'gold');
 
-      const detectedType = file && file.type.startsWith('video') ? 'video' : (file && file.type === 'application/pdf' ? 'pdf' : type);
-      const prefix = detectedType === 'video' ? 'Vidéo' : detectedType === 'pdf' ? 'PDF' : 'Ressource';
-      const finalTitle = customTitle || `${prefix} — ${lessonTitle || (file ? file.name : 'Cours')}`;
+      const finalTitle = customTitle || `${activeCmsTarget.slotLabel} — ${activeCmsTarget.lessonTitle}`;
       const objectUrl = file ? URL.createObjectURL(file) : null;
+      const resType = activeCmsTarget.slotKey === 'video' ? 'video' : (file && file.type.startsWith('video') ? 'video' : 'pdf');
+
+      // Replace existing file in same lesson+slot if re-uploaded, or add new
+      state.resources = (state.resources || []).filter(r => !(r.lessonId === activeCmsTarget.lessonId && r.slotKey === activeCmsTarget.slotKey));
       state.resources.unshift({
         id: 'res_' + Date.now(),
         level,
         period,
-        lessonId,
-        lessonTitle,
-        type: detectedType,
+        lessonId: activeCmsTarget.lessonId,
+        lessonTitle: activeCmsTarget.lessonTitle,
+        slotKey: activeCmsTarget.slotKey,
+        slotLabel: activeCmsTarget.slotLabel,
+        type: resType,
         title: finalTitle,
-        meta: file ? `${lessonTitle} · ${(file.size / 1024 / 1024).toFixed(2)} Mo` : `${lessonTitle} · Lien externe`,
+        meta: file ? `${activeCmsTarget.slotLabel} · ${(file.size / 1024 / 1024).toFixed(2)} Mo` : `${activeCmsTarget.slotLabel} · Lien externe`,
         url: extUrl || '',
         objectUrl
       });
       document.getElementById('cms-res-title').value = '';
       document.getElementById('cms-res-url').value = '';
       if (fileInput) fileInput.value = '';
+      document.getElementById('cms-attach-drawer')?.classList.add('hidden');
       saveState();
-      toast(`Fichier associé à « ${lessonTitle} » !`, 'emerald');
+      renderCmsLessonsMatrix();
+      toast(`${activeCmsTarget.slotLabel} associé à « ${activeCmsTarget.lessonTitle} » !`, 'emerald');
     });
 
     // Change Password handler
